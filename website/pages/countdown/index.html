@@ -41,7 +41,7 @@
     .date-range {
       font-size: 14px;
       color: #7070a8;
-      line-height: 1.9;
+      line-height: 1.2;
       margin-bottom: 36px;
       font-size: 18px;
     }
@@ -402,6 +402,11 @@
     return parts.join(' ');
   }
 
+  function fmtDurationWithHours(ms) {
+    const totalHours = Math.floor(ms / 3600000);
+    return `${fmtDuration(ms)} (${totalHours}h)`;
+  }
+
   /* ── Favicon ──────────────────────────────────────────────────── */
   const FAV_CIRC = 2 * Math.PI * 11; // r=11 → ≈ 69.115
 
@@ -520,9 +525,9 @@
         `<div class="stat-row"><span class="stat-label">Total</span><span class="stat-value">${fmtDuration(end - start)}</span></div>`;
     } else {
       sl.innerHTML =
-        `<div class="stat-row"><span class="stat-label">Elapsed</span><span class="stat-value">${fmtDuration(now - start)}</span></div>` +
-        `<div class="stat-row"><span class="stat-label">Remaining</span><span class="stat-value">${fmtDuration(end - now)}</span></div>` +
-        `<div class="stat-row"><span class="stat-label">Total</span><span class="stat-value">${fmtDuration(end - start)}</span></div>`;
+        `<div class="stat-row"><span class="stat-label">Elapsed</span><span class="stat-value">${fmtDurationWithHours(now - start)}</span></div>` +
+        `<div class="stat-row"><span class="stat-label">Remaining</span><span class="stat-value">${fmtDurationWithHours(end - now)}</span></div>` +
+        `<div class="stat-row"><span class="stat-label">Total</span><span class="stat-value">${fmtDurationWithHours(end - start)}</span></div>`;
     }
   }
 
