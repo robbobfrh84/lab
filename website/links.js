@@ -20,7 +20,7 @@ var other = [ // * MUST be var, need to access it via window[...]
   { name: "tobob.earth: Bob's Portfolio Website", route: "https://tobob.earth", mobile: true, 
     sheet: "https://docs.google.com/spreadsheets/d/1h7AQcnPrSPL9kwPwcBwkRRHB_VIdJ-NszRY1eYJHf24/edit#gid=1906007068",
     github: "https://github.com/robbobfrh84/portfolio"},
-  { name: "colorai.farm: Color A.I Generator", route: "https://colorai.farm", mobile: true, 
+  { name: "Color A.I Generator", route: "https://robbobfrh84.github.io/palm-ai-app/", mobile: true, 
     github: "https://github.com/robbobfrh84/palm-ai-app/tree/gh-pages" },
   { name: "Kiss the Sky: Evolution Game", route: "https://matthewmain.github.io/kiss_the_sky/", mobile: true, 
     github: "https://github.com/matthewmain/kiss_the_sky",
